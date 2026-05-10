@@ -1,5 +1,7 @@
 # Cloudflare Hardening & Migration
 
+<p align="center"><img src="./assets/og-image.png" alt="cloudflare-migration-kit banner" width="800"></p>
+
 > Move your SMB off legacy hosting onto Cloudflare — faster site, lower bill, locked-down security.
 
 [![CI](https://github.com/QuantumSwarms/cloudflare-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/QuantumSwarms/cloudflare-migration-kit/actions/workflows/ci.yml)
